@@ -1,3 +1,26 @@
+> [!IMPORTANT]
+> **This repository is a third-party fork of [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) (v1.3.7).** All credit for the original software and core features belongs to the upstream author.
+> This fork **focuses solely on solving layout pain points of Panel Mode** when monitoring many metrics. Horizontal bar and taskbar modes remain unchanged.
+>
+> **[⬇ Download Dual-Column Release](https://github.com/chinesechenyu/LiteMonitor/releases/tag/v1.3.7-dual-column)** · **[Full Dual-Column Guide (EN)](https://github.com/chinesechenyu/LiteMonitor/blob/dual-column-1.3.7/README-DUAL.en.md)** · **[中文说明](./README.md)**
+
+### What Upstream Pain Points Does This Fork Solve?
+
+| Upstream Pain Point | What This Fork Adds | Result |
+| --- | --- | --- |
+| Single-column panel grows **too tall** with many metrics | **In-group Dual Column** & **Left-Right Split** modes | Doubles horizontal density, drastically cuts vertical height |
+| Key or long metrics feel cramped in half-width slots; odd items leave empty space | Per-item **Full-Row** toggle + odd trailing item auto-expands | Clean, balanced grid with no awkward gaps |
+| Progress bars add vertical height when you only want raw numbers | Global **Hide Progress Bars** & per-item **Compact** toggle | Crisp label + value layout with tighter rows |
+| Group headers (CPU / GPU / Host) take extra vertical space | **Hide Group Titles** toggle (menu + settings page) | Even more compact desktop footprint |
+| Changing width in dual-column mode overwrites single-column width | Dedicated **Dual-Column Panel Width** setting | Switch between single and dual column freely |
+
+### Live Comparison Screenshots
+
+| Upstream Single Column | In-Group Dual Column | Left-Right Split |
+| :---: | :---: | :---: |
+| ![Original](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/01-single-column.png) | ![InGroup](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/06-in-group-dual.png) | ![Split](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/07-left-right-split.png) |
+
+---
 [中文文档](./README.md)
 
 # <img src="./resources/screenshots/logo.png"  width="28" style="vertical-align: middle; margin-top: -4px;" /> LiteMonitor
