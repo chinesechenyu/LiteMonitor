@@ -1,3 +1,26 @@
+> [!IMPORTANT]
+> **本仓库是 [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)（v1.3.7）的第三方 Fork 修改分支**，原作者版权与核心功能归上游所有。
+> 本分支**仅解决原版「桌面面板模式」在多指标场景下的布局痛点**，横条模式与任务栏模式保持原样。
+>
+> **[⬇ 下载双列版 Release](https://github.com/chinesechenyu/LiteMonitor/releases/tag/v1.3.7-dual-column)** · **[查看完整双列说明（中文）](https://github.com/chinesechenyu/LiteMonitor/blob/dual-column-1.3.7/README-DUAL.md)** · **[English README](./README.en.md)**
+
+### 本分支解决了原版（主线）的哪些痛点？
+
+| 原版主线痛点 | 本分支新增解法 | 效果 |
+| --- | --- | --- |
+| 监控项多时，**单列面板过长**，纵向挤占半块屏幕 | **组内双列** / **左右分组** 两种双栏布局 | 同屏信息密度翻倍，纵向高度大幅缩短 |
+| 个别重点/长文本指标在半格里显示拥挤；奇数项末尾留白 | 单条目 **「整行」** 开关 + 奇数落单项自动占满整行 | 重点指标完整舒展，版面不再缺角 |
+| 进度条占用行高，只想快速扫读纯数字 | 全局 **「隐藏进度条」** & 单条目 **「紧凑」** 开关 | 仅保留标签 + 数值，行高更紧致 |
+| CPU / GPU / 主机等分组大标题浪费纵向空间 | **「隐藏分组标题」** 开关（右键菜单与设置页双入口） | 进一步压缩面板高度 |
+| 调整双列宽时容易误改原单列宽度 | **独立「双列面板宽度」** 设置 | 切换单/双列互不干扰 |
+
+### 实跑效果对比（全部为真实运行截图）
+
+| 原版单列 | 组内双列（实跑） | 左右分组（实跑） |
+| :---: | :---: | :---: |
+| ![Original](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/01-single-column.png) | ![InGroup](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/06-in-group-dual.png) | ![Split](https://raw.githubusercontent.com/chinesechenyu/LiteMonitor/dual-column-1.3.7/docs/dual-column-screenshots/07-left-right-split.png) |
+
+---
 [English](./README.en.md)
 
 # <img src="./resources/screenshots/logo.png"  width="28" style="vertical-align: middle; margin-top: -4px;" /> LiteMonitor
